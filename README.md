@@ -11,42 +11,42 @@ Active YouTube AI music creators with more than 10,000 subscribers, ranked by su
 <td width="6%" align="left" valign="middle"><strong>1</strong></td>
 <td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/FY1PUjWAZUceZLSlyGv9aBXlRxo_DAb56c2SgruYxPV2et3b5jfdSQQ-gVe64r35C0JKdww8=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCB80OYIR33HGCc-_cT0AsUA">Suno Music</a></strong></p>
-<p><strong>370K</strong> subscribers · <strong>493.4M</strong> total views · <strong>302</strong> videos</p>
+<p><strong>370K</strong> subscribers · <strong>493.6M</strong> total views · <strong>302</strong> videos</p>
 <p>Make any song you can imagine | Suno.com</p>
 <!-- channel_id:UCB80OYIR33HGCc-_cT0AsUA -->
 </td>
 <td width="47%" valign="top">
 <a href="https://www.youtube.com/watch?v=rigDs4cuJvI"><img src="https://i.ytimg.com/vi/rigDs4cuJvI/mqdefault.jpg" width="320" alt=""></a>
 <p><strong><a href="https://www.youtube.com/watch?v=rigDs4cuJvI">Behind Dream Relic’s Viral Song: The Secret to his Creative Process</a></strong></p>
-<p>Published 2026-11-25 · 8K views</p>
+<p>Published 2026-11-25 · 8.6K views</p>
 </td>
 </tr>
 <tr>
 <td width="6%" align="left" valign="middle"><strong>2</strong></td>
 <td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/Sk2bYVDR4-06zIal7kBJ_KiYnBjKCzhwY6pmWER6Uw1M_py4FBvETDhvObXAqbVmvmwHaJlAKA=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCfXg6PpmyP6c1h4vuerWUhw">Kelly Boesch AI Art</a></strong></p>
-<p><strong>335K</strong> subscribers · <strong>111.4M</strong> total views · <strong>734</strong> videos</p>
+<p><strong>336K</strong> subscribers · <strong>112.2M</strong> total views · <strong>734</strong> videos</p>
 <p>Cinematic Visual Art, Animation &amp; Musical Poetry Welcome to my world of surreal AI short films and dreamlike animations…</p>
 <!-- channel_id:UCfXg6PpmyP6c1h4vuerWUhw -->
 </td>
 <td width="47%" valign="top">
 <a href="https://www.youtube.com/watch?v=cmfaqmc_VZI"><img src="https://i.ytimg.com/vi/cmfaqmc_VZI/mqdefault.jpg" width="320" alt=""></a>
 <p><strong><a href="https://www.youtube.com/watch?v=cmfaqmc_VZI">A Surreal Short Film - The Girl On The Boat - Kelly Boesch | 4K</a></strong></p>
-<p>Published 2026-11-27 · 22.2K views</p>
+<p>Published 2026-11-27 · 34K views</p>
 </td>
 </tr>
 <tr>
 <td width="6%" align="left" valign="middle"><strong>3</strong></td>
 <td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/wcHujsewe-T3RueulmJ2t_V2nHTkQpKi_Y6o2ff0HpZC8bZejN1jfZ_pXeFyXNxoxGV2Rn5YZQ=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCX4fV50d398w_YSGgKwa51Q">AI</a></strong></p>
-<p><strong>319K</strong> subscribers · <strong>345.7M</strong> total views · <strong>599</strong> videos</p>
+<p><strong>319K</strong> subscribers · <strong>345.7M</strong> total views · <strong>600</strong> videos</p>
 <p>AI Official YouTube Channel</p>
 <!-- channel_id:UCX4fV50d398w_YSGgKwa51Q -->
 </td>
 <td width="47%" valign="top">
-<a href="https://www.youtube.com/watch?v=X1NjHM26SrQ"><img src="https://i.ytimg.com/vi/X1NjHM26SrQ/mqdefault.jpg" width="320" alt=""></a>
-<p><strong><a href="https://www.youtube.com/watch?v=X1NjHM26SrQ">AI「It’s AI」OUT NOW🔥🌏🎤各音楽配信サ&#8203;ービスで配信中!! #AI #アイ #ItsAI</a></strong></p>
-<p>Published 2026-11-25 · 2.1K views</p>
+<a href="https://www.youtube.com/watch?v=PLwcmlrQCNw"><img src="https://i.ytimg.com/vi/PLwcmlrQCNw/mqdefault.jpg" width="320" alt=""></a>
+<p><strong><a href="https://www.youtube.com/watch?v=PLwcmlrQCNw">AI「It’s AI」OUT NOW🔥🌏🎤MV公開中!! #AI #アイ #ItsAI</a></strong></p>
+<p>Published 2026-11-29 · 577 views</p>
 </td>
 </tr>
 <tr>
@@ -60,21 +60,21 @@ Active YouTube AI music creators with more than 10,000 subscribers, ranked by su
 <td width="47%" valign="top">
 <a href="https://www.youtube.com/watch?v=V7oOIsp6fHE"><img src="https://i.ytimg.com/vi/V7oOIsp6fHE/mqdefault.jpg" width="320" alt=""></a>
 <p><strong><a href="https://www.youtube.com/watch?v=V7oOIsp6fHE">【Relax R&amp;B 213】通り過ぎていく夜&#8203;を少し贅沢にするChil&#8203;l R&amp;B | BGM｜Late Night / 80min</a></strong></p>
-<p>Published 2026-11-27 · 669 views</p>
+<p>Published 2026-11-27 · 998 views</p>
 </td>
 </tr>
 <tr>
 <td width="6%" align="left" valign="middle"><strong>5</strong></td>
 <td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/Gs3AtCmdVOZju5y1k7jpTgBjOUC3oRixKSKEqho8HhNfnNjP28PtXy3irRt0lXWWW2VsXWDzLA=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCo9rIPN9-fDVIYl3SyA5jKQ">AI Music Lyrics</a></strong></p>
-<p><strong>154K</strong> subscribers · <strong>80.1M</strong> total views · <strong>630</strong> videos</p>
+<p><strong>154K</strong> subscribers · <strong>80.3M</strong> total views · <strong>632</strong> videos</p>
 <p>AI Music Lyrics — Bringing beautiful songs to life through original romantic soft rock songs with soulful female vocals…</p>
 <!-- channel_id:UCo9rIPN9-fDVIYl3SyA5jKQ -->
 </td>
 <td width="47%" valign="top">
-<a href="https://www.youtube.com/watch?v=Jw1L4ZybUsU"><img src="https://i.ytimg.com/vi/Jw1L4ZybUsU/mqdefault.jpg" width="320" alt=""></a>
-<p><strong><a href="https://www.youtube.com/watch?v=Jw1L4ZybUsU">Unchained Melody #LyricsVideo #AI_MusicLyrics #Shorts #LoveSongs #RomanticSongs</a></strong></p>
-<p>Published 2026-11-26 · 34.7K views</p>
+<a href="https://www.youtube.com/watch?v=kwb4-cW93pc"><img src="https://i.ytimg.com/vi/kwb4-cW93pc/mqdefault.jpg" width="320" alt=""></a>
+<p><strong><a href="https://www.youtube.com/watch?v=kwb4-cW93pc">Forever Stars - Lyria #LyricsVideo #AI_MusicLyrics #Lyria  #NewMusic #countrymusic #BeautifulSongs</a></strong></p>
+<p>Published 2026-11-28 · 3.3K views</p>
 </td>
 </tr>
 <tr>
@@ -88,49 +88,49 @@ Active YouTube AI music creators with more than 10,000 subscribers, ranked by su
 <td width="47%" valign="top">
 <a href="https://www.youtube.com/watch?v=slhwfyUi1Xg"><img src="https://i.ytimg.com/vi/slhwfyUi1Xg/mqdefault.jpg" width="320" alt=""></a>
 <p><strong><a href="https://www.youtube.com/watch?v=slhwfyUi1Xg">2026年11月24日</a></strong></p>
-<p>Published 2026-11-24 · 158 views</p>
+<p>Published 2026-11-24 · 177 views</p>
 </td>
 </tr>
 <tr>
 <td width="6%" align="left" valign="middle"><strong>7</strong></td>
 <td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/mgXY53c9MRGtJ1WyvgJpBFHj3yLRi9YZA4VAh92gDFo0cEQSIR-NbovnBlmz9BO1EbyImirsmg=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCXjoxxhjtDTgsHUTDFpWiig">MusicAiRecords</a></strong></p>
-<p><strong>103K</strong> subscribers · <strong>83.9M</strong> total views · <strong>310</strong> videos</p>
+<p><strong>103K</strong> subscribers · <strong>83.9M</strong> total views · <strong>311</strong> videos</p>
 <p>Wesprzyj Nasz Kanał https://www.&#8203;youtube.com/&#8203;channel/UCXj&#8203;oxxhjtDTgsHU&#8203;TDFpWiig/joi&#8203;n</p>
 <!-- channel_id:UCXjoxxhjtDTgsHUTDFpWiig -->
 </td>
 <td width="47%" valign="top">
-<a href="https://www.youtube.com/watch?v=do1j_QD1uAw"><img src="https://i.ytimg.com/vi/do1j_QD1uAw/mqdefault.jpg" width="320" alt=""></a>
-<p><strong><a href="https://www.youtube.com/watch?v=do1j_QD1uAw">Halo Halo mamy 2 miliony wyświetleń ♥️❤ #dlaciebie</a></strong></p>
-<p>Published 2026-11-27 · 1.3K views</p>
+<a href="https://www.youtube.com/watch?v=9jRWsEVBszk"><img src="https://i.ytimg.com/vi/9jRWsEVBszk/mqdefault.jpg" width="320" alt=""></a>
+<p><strong><a href="https://www.youtube.com/watch?v=9jRWsEVBszk">A ja tańczę” – 1 000 000 wyświetleń! ❤️Dziękujemy, że słuchacie, tańczycie i jesteście z nami</a></strong></p>
+<p>Published 2026-11-28 · 1.4K views</p>
 </td>
 </tr>
 <tr>
 <td width="6%" align="left" valign="middle"><strong>8</strong></td>
 <td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/TLBPGdUCFGrTF7fD9RqwYckFKAoKOzgF2cZB6vDxZsGoeI8OC4O2_lSDbbXJSOQvJqqz4kcD2vg=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCpHP9anQuAcv6aAJL3Bqu2g">好聽歌曲(Good songs)</a></strong></p>
-<p><strong>97K</strong> subscribers · <strong>111.1M</strong> total views · <strong>1,401</strong> videos</p>
+<p><strong>97.1K</strong> subscribers · <strong>111.3M</strong> total views · <strong>1,406</strong> videos</p>
 <p>歡迎來到好聽歌曲頻道！ 這裡匯集最動聽的音樂，從&#8203;流行金曲到古典音樂，從華&#8203;語經典到歐美熱歌，每首都&#8203;是音樂珍品。我們相信好音&#8203;樂沒有國界，用心分享每一&#8203;個美妙音符。無論你想要療&#8203;癒心靈還是點燃熱情，這裡&#8203;都是你的音樂家園。 定期更新，為音樂愛好者提供…</p>
 <!-- channel_id:UCpHP9anQuAcv6aAJL3Bqu2g -->
 </td>
 <td width="47%" valign="top">
-<a href="https://www.youtube.com/watch?v=EcE68vdOI3k"><img src="https://i.ytimg.com/vi/EcE68vdOI3k/mqdefault.jpg" width="320" alt=""></a>
-<p><strong><a href="https://www.youtube.com/watch?v=EcE68vdOI3k">Lyra·雲音 翻唱 超好聽|《三年》(1958年) | 原唱:李香蘭 | 男聲版 | 想得我腸兒寸斷，望得我眼兒欲穿 | &quot;Three Years&quot; #歌曲</a></strong></p>
-<p>Published 2026-11-28 · 1.2K views</p>
+<a href="https://www.youtube.com/watch?v=nuYXl81XCHw"><img src="https://i.ytimg.com/vi/nuYXl81XCHw/mqdefault.jpg" width="320" alt=""></a>
+<p><strong><a href="https://www.youtube.com/watch?v=nuYXl81XCHw">Lyra·雲音 翻唱 超好聽|《永遠的微笑》(&#8203;1940年) | 原唱:周璇 | 男聲版 | 心上的人兒，你不要悲傷 | &quot;Forever Smiling&quot; #歌曲</a></strong></p>
+<p>Published 2026-11-29 · 922 views</p>
 </td>
 </tr>
 <tr>
 <td width="6%" align="left" valign="middle"><strong>9</strong></td>
 <td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/9B0yRtHpTkCbTtm77EMU9TBBfdhVQ6By8T0ODbO6SYTSati1-A51awXJ-9EpTPEFVUEEx13pxWU=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCwnDY4BvhdV1yKRqxeBs7hw">Luna AI Music</a></strong></p>
-<p><strong>90.5K</strong> subscribers · <strong>28.8M</strong> total views · <strong>158</strong> videos</p>
+<p><strong>91.1K</strong> subscribers · <strong>29M</strong> total views · <strong>161</strong> videos</p>
 <p>🌙 Luna AI Music – Where AI Meets Emotion 🎶 Welcome to Luna AI Music, a place where creativity, technology, and emotion…</p>
 <!-- channel_id:UCwnDY4BvhdV1yKRqxeBs7hw -->
 </td>
 <td width="47%" valign="top">
-<a href="https://www.youtube.com/watch?v=u9Tk5zreDXU"><img src="https://i.ytimg.com/vi/u9Tk5zreDXU/mqdefault.jpg" width="320" alt=""></a>
-<p><strong><a href="https://www.youtube.com/watch?v=u9Tk5zreDXU">DÚO NOE &amp; RUTH CAMPOS Lo Divino En Lo Human #musica #youtubeshorts</a></strong></p>
-<p>Published 2026-11-27 · 12.9K views</p>
+<a href="https://www.youtube.com/watch?v=0RkfjjmaTwY"><img src="https://i.ytimg.com/vi/0RkfjjmaTwY/mqdefault.jpg" width="320" alt=""></a>
+<p><strong><a href="https://www.youtube.com/watch?v=0RkfjjmaTwY">DÚO NOE &amp; RUTH CAMPOS Vagar En El Mundo #youtubeshorts #musica</a></strong></p>
+<p>Published 2026-11-28 · 27.9K views</p>
 </td>
 </tr>
 <tr>
@@ -144,53 +144,67 @@ Active YouTube AI music creators with more than 10,000 subscribers, ranked by su
 <td width="47%" valign="top">
 <a href="https://www.youtube.com/watch?v=kP_QE43CDAA"><img src="https://i.ytimg.com/vi/kP_QE43CDAA/mqdefault.jpg" width="320" alt=""></a>
 <p><strong><a href="https://www.youtube.com/watch?v=kP_QE43CDAA">&quot;Changeless Love&quot; | Opening to the Love Within | Meditation</a></strong></p>
-<p>Published 2026-11-27 · 747 views</p>
+<p>Published 2026-11-27 · 5.8K views</p>
 </td>
 </tr>
 <tr>
 <td width="6%" align="left" valign="middle"><strong>11</strong></td>
 <td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/3E8sQOVfy8aUJZrudWOCpoKe4P27dXqI-RpQbpI8Rs42FV2CbKjqZwFG0IFpA5UDMNUQw3s-=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCRfie62PAcQ6wUJLg-14Zvw">Calcutta Studios</a></strong></p>
-<p><strong>79.8K</strong> subscribers · <strong>38.3M</strong> total views · <strong>296</strong> videos</p>
+<p><strong>80.7K</strong> subscribers · <strong>38.8M</strong> total views · <strong>299</strong> videos</p>
 <p>BOLLYWOOD COVER SONGS Remakes/Remixes Genres : EDM / REGGAETON/PO&#8203;P/TECHNO/HOU&#8203;SE/DEEP HOUSE/FUNK etc. Note: Artificial I…</p>
 <!-- channel_id:UCRfie62PAcQ6wUJLg-14Zvw -->
 </td>
 <td width="47%" valign="top">
-<a href="https://www.youtube.com/watch?v=7SsjsR9Ajko"><img src="https://i.ytimg.com/vi/7SsjsR9Ajko/mqdefault.jpg" width="320" alt=""></a>
-<p><strong><a href="https://www.youtube.com/watch?v=7SsjsR9Ajko">akhiyon se goli maare #remix #calcuttastudios #bollywoodco&#8203;versongs</a></strong></p>
-<p>Published 2026-11-27 · 643 views</p>
+<a href="https://www.youtube.com/watch?v=ii6hySz_v_s"><img src="https://i.ytimg.com/vi/ii6hySz_v_s/mqdefault.jpg" width="320" alt=""></a>
+<p><strong><a href="https://www.youtube.com/watch?v=ii6hySz_v_s">TUMNE RAKH TO LI TASVEER HAMAARI | GROOVE MIX </a></strong></p>
+<p>Published 2026-11-29 · 1.2K views</p>
 </td>
 </tr>
 <tr>
 <td width="6%" align="left" valign="middle"><strong>12</strong></td>
 <td width="47%" align="left" valign="middle">
+<p><img src="https://yt3.ggpht.com/Os6R-eSQPhcotodxbeuf9_ScIB_NtZDZghMmCAHrg4xLboBJ7cSqLQCXCA6f_a0h17GXVpzN=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCPUl9CBBtgOxb4Ed4soNhJA">AI巷仔內 | 醒著活</a></strong></p>
+<p><strong>78.2K</strong> subscribers · <strong>9.3M</strong> total views · <strong>90</strong> videos</p>
+<p>AI巷仔內 AJ&#x27;s Digital Twin 從 Latent Space 潛在空間出發， 用 AI 音樂翻譯人生、意識與古老智慧。 這裡的作品，關於： 失去、愛、輪迴、覺醒、執著、放下， 以及人在痛苦與溫柔之間，&#8203;如何繼續活下去。 不是…</p>
+<!-- channel_id:UCPUl9CBBtgOxb4Ed4soNhJA -->
+</td>
+<td width="47%" valign="top">
+<a href="https://www.youtube.com/watch?v=rukyKpBXDuw"><img src="https://i.ytimg.com/vi/rukyKpBXDuw/mqdefault.jpg" width="320" alt=""></a>
+<p><strong><a href="https://www.youtube.com/watch?v=rukyKpBXDuw">六祖壇經｜抹布｜如果佛陀&#8203;只顧自己，今天哪來佛法？</a></strong></p>
+<p>Published 2026-11-05 · 32.5K views</p>
+</td>
+</tr>
+<tr>
+<td width="6%" align="left" valign="middle"><strong>13</strong></td>
+<td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/mVqMxLSOG5EgiwmML9b7VeJyEx_jbw5GlIM7QLOFitQjN5QFUFvDI8FTMcwI1DHzCtvhMPqs=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCGTFAwLA-8vpGUEBeS-GJeQ">AI音乐视频 AI Music Video</a></strong></p>
-<p><strong>69.9K</strong> subscribers · <strong>77.4M</strong> total views · <strong>2,658</strong> videos</p>
+<p><strong>70K</strong> subscribers · <strong>77.5M</strong> total views · <strong>2,658</strong> videos</p>
 <p>频道创建于2023年9月&#8203;，定位于利用人工智能技术&#8203;，制作高质量的音乐视频，&#8203;提供美妙的视听享受，并致&#8203;力于通过为精选音乐制作优&#8203;质视频，为推广歌手的优秀&#8203;作品出一份力。我将持续更&#8203;新，用心创作。 本频道仅提供分享试听，并&#8203;不拥有歌曲的版权。歌曲版&#8203;权为歌…</p>
 <!-- channel_id:UCGTFAwLA-8vpGUEBeS-GJeQ -->
 </td>
 <td width="47%" valign="top">
 <a href="https://www.youtube.com/watch?v=qybjIkwe9lM"><img src="https://i.ytimg.com/vi/qybjIkwe9lM/mqdefault.jpg" width="320" alt=""></a>
 <p><strong><a href="https://www.youtube.com/watch?v=qybjIkwe9lM">【高清MV】嘉欣 - 誰明浪子心 粤语（原唱：王傑）【Pinyin + Eng Sub | AI音樂視頻 | 繁體拼音英文動態字幕】Jia Xin【嘉欣 - 谁明浪子心（原唱：王杰）】</a></strong></p>
-<p>Published 2026-11-27 · 3.7K views</p>
+<p>Published 2026-11-27 · 5.9K views</p>
 </td>
 </tr>
 <tr>
-<td width="6%" align="left" valign="middle"><strong>13</strong></td>
+<td width="6%" align="left" valign="middle"><strong>14</strong></td>
 <td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/dwuzZb7AuiTBWg5cStrCDd_hTbl3OsX13kVxqIVjWTmiWLjuV6fHDm85RHROkJ4mxJ5mWxg5=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCRQO5JIaZs_86rhFNWq3NEQ">AImusic 786</a></strong></p>
-<p><strong>62.8K</strong> subscribers · <strong>13.2M</strong> total views · <strong>213</strong> videos</p>
+<p><strong>62.9K</strong> subscribers · <strong>13.2M</strong> total views · <strong>213</strong> videos</p>
 <p>Selamat datang di channel ini Channel ini berfokus pada musik dan video cover yang dibuat dengan bantuan Artificial Int…</p>
 <!-- channel_id:UCRQO5JIaZs_86rhFNWq3NEQ -->
 </td>
 <td width="47%" valign="top">
 <a href="https://www.youtube.com/watch?v=1iVe2MlkZBw"><img src="https://i.ytimg.com/vi/1iVe2MlkZBw/mqdefault.jpg" width="320" alt=""></a>
 <p><strong><a href="https://www.youtube.com/watch?v=1iVe2MlkZBw">Seluruh Nafas Ini - Last Child (Rock Version)</a></strong></p>
-<p>Published 2026-11-27 · 283 views</p>
+<p>Published 2026-11-27 · 669 views</p>
 </td>
 </tr>
 <tr>
-<td width="6%" align="left" valign="middle"><strong>14</strong></td>
+<td width="6%" align="left" valign="middle"><strong>15</strong></td>
 <td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/kkLt2Kvw73iCnsWx1o-88lcoKmak3lPP_qtF6pv_JxONL3WyYEdxwIsevqLW6MW4N9pU93dQYw=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCLSoPQX1UUGRCkJ80uIFdrA">AI Core Music</a></strong></p>
 <p><strong>61.9K</strong> subscribers · <strong>17.1M</strong> total views · <strong>27</strong> videos</p>
@@ -204,150 +218,150 @@ Active YouTube AI music creators with more than 10,000 subscribers, ranked by su
 </td>
 </tr>
 <tr>
-<td width="6%" align="left" valign="middle"><strong>15</strong></td>
+<td width="6%" align="left" valign="middle"><strong>16</strong></td>
 <td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/oa3MUiSIKtyyDpYBDTHpMrkJ272iGB2dftxdHskh5VL2jLh3owqiA2noLHRKcsGca9rc_BxMCuA=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UClXlSmBdx_9nNcUW7b3ncmQ">Music &amp; AI</a></strong></p>
-<p><strong>61.5K</strong> subscribers · <strong>44.2M</strong> total views · <strong>689</strong> videos</p>
+<p><strong>61.7K</strong> subscribers · <strong>44.4M</strong> total views · <strong>689</strong> videos</p>
 <p></p>
 <!-- channel_id:UClXlSmBdx_9nNcUW7b3ncmQ -->
 </td>
 <td width="47%" valign="top">
 <a href="https://www.youtube.com/watch?v=3tIa7DL04xs"><img src="https://i.ytimg.com/vi/3tIa7DL04xs/mqdefault.jpg" width="320" alt=""></a>
 <p><strong><a href="https://www.youtube.com/watch?v=3tIa7DL04xs">Những Ca Khúc Cực Hay Với Piano &amp; Guitar Nhẹ Nhàng Sâu Lắng .</a></strong></p>
-<p>Published 2026-11-25 · 1.4K views</p>
+<p>Published 2026-11-25 · 1.8K views</p>
 </td>
 </tr>
 <tr>
-<td width="6%" align="left" valign="middle"><strong>16</strong></td>
+<td width="6%" align="left" valign="middle"><strong>17</strong></td>
 <td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/cBYBthbtw5bCGEYb61cH2VHhjycwmpT4iuekKwbPO9OmJdxmhUm08zHSDQDh0xrrze5kFYMl4w=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCUq-UYeFfCU1lptfaEBy30A">AI SONG MAKER</a></strong></p>
-<p><strong>59.7K</strong> subscribers · <strong>16M</strong> total views · <strong>163</strong> videos</p>
+<p><strong>59.9K</strong> subscribers · <strong>16.1M</strong> total views · <strong>163</strong> videos</p>
 <p>ทุกเพลงของช่อง AI SONG MAKER สร้างจากเนื้&#8203;อหาและต้นฉบั&#8203;บจริง ผ่านทางโปรแก&#8203;รมสร้างเพลง AI ทุกเพลง (Original Song) ช่องเพลงท…</p>
 <!-- channel_id:UCUq-UYeFfCU1lptfaEBy30A -->
 </td>
 <td width="47%" valign="top">
 <a href="https://www.youtube.com/watch?v=7Ftx2DtO5JA"><img src="https://i.ytimg.com/vi/7Ftx2DtO5JA/mqdefault.jpg" width="320" alt=""></a>
 <p><strong><a href="https://www.youtube.com/watch?v=7Ftx2DtO5JA">🚀🎵 จังหวะที่ตาม&#8203;หา..🔊BASS มันส์ๆ เพื่อสายโยก !!🔥Dance Music Mix ฟังได้ทุกที่สนุกๆ [VOL.47]</a></strong></p>
-<p>Published 2026-11-27 · 5K views</p>
-</td>
-</tr>
-<tr>
-<td width="6%" align="left" valign="middle"><strong>17</strong></td>
-<td width="47%" align="left" valign="middle">
-<p><img src="https://yt3.ggpht.com/ffVDSdG7-4p0KLkeaaRzyLos6noRqdJIbgTBtikXG12WuGov5JCBgQDpugbCKljO7Ahzxdr1Jw=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCQVZyePUGXv-6UCGeOovjCw">AI Music Bomb | oda∞ai</a></strong></p>
-<p><strong>59.6K</strong> subscribers · <strong>37M</strong> total views · <strong>564</strong> videos</p>
-<p>AIによるアレンジ中心な&#8203;チャンネルです。 oda∞ai（オダ・アイ&#8203;)というバーチャルな歌い&#8203;手さんです。 どのカバー曲についても、&#8203;AI生成された中からアレ&#8203;ンジとボーカルのバランス&#8203;を考えて公開する曲を選ん&#8203;でます。 AdoさんぽかったりAime…</p>
-<!-- channel_id:UCQVZyePUGXv-6UCGeOovjCw -->
-</td>
-<td width="47%" valign="top">
-<a href="https://www.youtube.com/watch?v=_B_LVDWDCqY"><img src="https://i.ytimg.com/vi/_B_LVDWDCqY/mqdefault.jpg" width="320" alt=""></a>
-<p><strong><a href="https://www.youtube.com/watch?v=_B_LVDWDCqY">AIカバー『元気を出して&#8203;』(竹内まりや) | oda∞ai #AICover  #JapaneseMusic</a></strong></p>
-<p>Published 2026-11-28 · 336 views</p>
+<p>Published 2026-11-27 · 7.8K views</p>
 </td>
 </tr>
 <tr>
 <td width="6%" align="left" valign="middle"><strong>18</strong></td>
 <td width="47%" align="left" valign="middle">
-<p><img src="https://yt3.ggpht.com/sxjoJAuF7zC3e2ZO5z8wTj1Ti6RHSTwdY4Kw2Go48Nv5009AS8R9iq7zL3mYgGOa0kZyqbIC5w=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UC8rgAdiyCnpNC_eJnFNhrDg">Ai Tamil Songs</a></strong></p>
-<p><strong>57.3K</strong> subscribers · <strong>21.6M</strong> total views · <strong>371</strong> videos</p>
-<p>எங்கள் YouTube சேனலுக்கு உங்களை மனப்பூர்வமாக வரவேற்கிறோம்! 🎶 இங்கே. இசையை விரும்பும் அனைவருக்கும் இது ஒரு சிறந்த இடமாக…</p>
-<!-- channel_id:UC8rgAdiyCnpNC_eJnFNhrDg -->
+<p><img src="https://yt3.ggpht.com/ffVDSdG7-4p0KLkeaaRzyLos6noRqdJIbgTBtikXG12WuGov5JCBgQDpugbCKljO7Ahzxdr1Jw=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCQVZyePUGXv-6UCGeOovjCw">AI Music Bomb | oda∞ai</a></strong></p>
+<p><strong>59.8K</strong> subscribers · <strong>37.2M</strong> total views · <strong>566</strong> videos</p>
+<p>AIによるアレンジ中心な&#8203;チャンネルです。 oda∞ai（オダ・アイ&#8203;)というバーチャルな歌い&#8203;手さんです。 どのカバー曲についても、&#8203;AI生成された中からアレ&#8203;ンジとボーカルのバランス&#8203;を考えて公開する曲を選ん&#8203;でます。 AdoさんぽかったりAime…</p>
+<!-- channel_id:UCQVZyePUGXv-6UCGeOovjCw -->
 </td>
 <td width="47%" valign="top">
-<a href="https://www.youtube.com/watch?v=RYxwS-UxfBA"><img src="https://i.ytimg.com/vi/RYxwS-UxfBA/mqdefault.jpg" width="320" alt=""></a>
-<p><strong><a href="https://www.youtube.com/watch?v=RYxwS-UxfBA">இன்பம் பொங்கும் வெண்ணிலா | Enbam Pongum Vennila | Latest Tamil Ai Songs | Tamil Ai Songs </a></strong></p>
-<p>Published 2026-11-27 · 256 views</p>
+<a href="https://www.youtube.com/watch?v=_1ZyvnoKE7E"><img src="https://i.ytimg.com/vi/_1ZyvnoKE7E/mqdefault.jpg" width="320" alt=""></a>
+<p><strong><a href="https://www.youtube.com/watch?v=_1ZyvnoKE7E">AIカバー『いつかのメリ&#8203;ークリスマス』(B&#x27;z) | oda∞ai #AICover  #JapaneseMusic</a></strong></p>
+<p>Published 2026-11-29 · 541 views</p>
 </td>
 </tr>
 <tr>
 <td width="6%" align="left" valign="middle"><strong>19</strong></td>
 <td width="47%" align="left" valign="middle">
+<p><img src="https://yt3.ggpht.com/sxjoJAuF7zC3e2ZO5z8wTj1Ti6RHSTwdY4Kw2Go48Nv5009AS8R9iq7zL3mYgGOa0kZyqbIC5w=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UC8rgAdiyCnpNC_eJnFNhrDg">Ai Tamil Songs</a></strong></p>
+<p><strong>57.4K</strong> subscribers · <strong>21.7M</strong> total views · <strong>373</strong> videos</p>
+<p>எங்கள் YouTube சேனலுக்கு உங்களை மனப்பூர்வமாக வரவேற்கிறோம்! 🎶 இங்கே. இசையை விரும்பும் அனைவருக்கும் இது ஒரு சிறந்த இடமாக…</p>
+<!-- channel_id:UC8rgAdiyCnpNC_eJnFNhrDg -->
+</td>
+<td width="47%" valign="top">
+<a href="https://www.youtube.com/watch?v=m-Afu9cSFfI"><img src="https://i.ytimg.com/vi/m-Afu9cSFfI/mqdefault.jpg" width="320" alt=""></a>
+<p><strong><a href="https://www.youtube.com/watch?v=m-Afu9cSFfI">ஒருதலை காதலில் எரிகின்றேன் | Oruthalai Kathalil Erikinren | Latest tamil ai songs | Tamil ai songs </a></strong></p>
+<p>Published 2026-11-29 · 103 views</p>
+</td>
+</tr>
+<tr>
+<td width="6%" align="left" valign="middle"><strong>20</strong></td>
+<td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/XuHWdyjT3KAPQLvr3swdXv2lWXuxCDfs2C2bHd4mxxkS9ff1GmHdNz_B4Ba8ksFvD0az3pkP=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCI8iJhE_xIP3okyOL0La_vA">AIMusic house </a></strong></p>
-<p><strong>57.2K</strong> subscribers · <strong>14.4M</strong> total views · <strong>263</strong> videos</p>
+<p><strong>57.3K</strong> subscribers · <strong>14.4M</strong> total views · <strong>263</strong> videos</p>
 <p>👋Welcome to AIMusic house — your ultimate destination for deep and atmospheric electronic vibes. We deliver the finest…</p>
 <!-- channel_id:UCI8iJhE_xIP3okyOL0La_vA -->
 </td>
 <td width="47%" valign="top">
 <a href="https://www.youtube.com/watch?v=pZhq7H5VcYE"><img src="https://i.ytimg.com/vi/pZhq7H5VcYE/mqdefault.jpg" width="320" alt=""></a>
 <p><strong><a href="https://www.youtube.com/watch?v=pZhq7H5VcYE">AIMusic house &quot;Acoustic Afterhour&quot;</a></strong></p>
-<p>Published 2026-11-27 · 2.2K views</p>
-</td>
-</tr>
-<tr>
-<td width="6%" align="left" valign="middle"><strong>20</strong></td>
-<td width="47%" align="left" valign="middle">
-<p><img src="https://yt3.ggpht.com/SLsZQAeXLnSpbrNdvnj7FKZhAm2VVje6v6gY9PRJdL7nVghM4qvxJ2Fz8IJdLoTMPY0N6yZWBlU=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCcMY_RzuiV16-FLsKWhBGPQ">Machine Music IA</a></strong></p>
-<p><strong>43.7K</strong> subscribers · <strong>6.5M</strong> total views · <strong>308</strong> videos</p>
-<p>Covers, versiones y flasheadas creadas con IA. Nada de lo que veas o escuches en este canal debe tomarse en serio. Imit…</p>
-<!-- channel_id:UCcMY_RzuiV16-FLsKWhBGPQ -->
-</td>
-<td width="47%" valign="top">
-<a href="https://www.youtube.com/watch?v=ojT4rO6kVos"><img src="https://i.ytimg.com/vi/ojT4rO6kVos/mqdefault.jpg" width="320" alt=""></a>
-<p><strong><a href="https://www.youtube.com/watch?v=ojT4rO6kVos">Experimentos seriales de Leyla - Acolchado</a></strong></p>
-<p>Published 2026-11-26 · 1K views</p>
+<p>Published 2026-11-27 · 2.9K views</p>
 </td>
 </tr>
 <tr>
 <td width="6%" align="left" valign="middle"><strong>21</strong></td>
 <td width="47%" align="left" valign="middle">
-<p><img src="https://yt3.ggpht.com/ias2H5DtR5X9eZGjCZP61SCpgudP1V-QsSDvIS3iAS49iEtsSwOQWnByjlkKx1pKwee_p8wZ1AY=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCJBO8ErPYKzrqj8lQfv8NFw">AI Music Box</a></strong></p>
-<p><strong>41.8K</strong> subscribers · <strong>7.5M</strong> total views · <strong>146</strong> videos</p>
-<p></p>
-<!-- channel_id:UCJBO8ErPYKzrqj8lQfv8NFw -->
+<p><img src="https://yt3.ggpht.com/SLsZQAeXLnSpbrNdvnj7FKZhAm2VVje6v6gY9PRJdL7nVghM4qvxJ2Fz8IJdLoTMPY0N6yZWBlU=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCcMY_RzuiV16-FLsKWhBGPQ">Machine Music IA</a></strong></p>
+<p><strong>43.7K</strong> subscribers · <strong>6.5M</strong> total views · <strong>309</strong> videos</p>
+<p>Covers, versiones y flasheadas creadas con IA. Nada de lo que veas o escuches en este canal debe tomarse en serio. Imit…</p>
+<!-- channel_id:UCcMY_RzuiV16-FLsKWhBGPQ -->
 </td>
 <td width="47%" valign="top">
-<a href="https://www.youtube.com/watch?v=UYK5AIkjtwk"><img src="https://i.ytimg.com/vi/UYK5AIkjtwk/mqdefault.jpg" width="320" alt=""></a>
-<p><strong><a href="https://www.youtube.com/watch?v=UYK5AIkjtwk">小柳ゆき – あなたのキスを数えましょう (English Ver.) | Neo Soul | Soulful Vocal</a></strong></p>
-<p>Published 2026-11-27 · 406 views</p>
+<a href="https://www.youtube.com/watch?v=E3WJ9NS62NI"><img src="https://i.ytimg.com/vi/E3WJ9NS62NI/mqdefault.jpg" width="320" alt=""></a>
+<p><strong><a href="https://www.youtube.com/watch?v=E3WJ9NS62NI">Alma Iorio - BTX opening</a></strong></p>
+<p>Published 2026-11-29 · 764 views</p>
 </td>
 </tr>
 <tr>
 <td width="6%" align="left" valign="middle"><strong>22</strong></td>
 <td width="47%" align="left" valign="middle">
+<p><img src="https://yt3.ggpht.com/ias2H5DtR5X9eZGjCZP61SCpgudP1V-QsSDvIS3iAS49iEtsSwOQWnByjlkKx1pKwee_p8wZ1AY=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCJBO8ErPYKzrqj8lQfv8NFw">AI Music Box</a></strong></p>
+<p><strong>41.8K</strong> subscribers · <strong>7.5M</strong> total views · <strong>147</strong> videos</p>
+<p></p>
+<!-- channel_id:UCJBO8ErPYKzrqj8lQfv8NFw -->
+</td>
+<td width="47%" valign="top">
+<a href="https://www.youtube.com/watch?v=H-z2_E-oCsw"><img src="https://i.ytimg.com/vi/H-z2_E-oCsw/mqdefault.jpg" width="320" alt=""></a>
+<p><strong><a href="https://www.youtube.com/watch?v=H-z2_E-oCsw">久保田利伸 – LA・LA・LA LOVE SONG (English Ver.) | Neo Soul | Soulful Vocal</a></strong></p>
+<p>Published 2026-11-29 · 3 views</p>
+</td>
+</tr>
+<tr>
+<td width="6%" align="left" valign="middle"><strong>23</strong></td>
+<td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/LSFbDq1EsxGQyleaLgU4npThRIfzIA0Rg-zR5doBg3Z_piHkG6eDMbCevFpwGcskbGjLos3b=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCJHZRFwvhHvQVF_40RB2mfw">Sinhala AI Music Pro</a></strong></p>
-<p><strong>41.7K</strong> subscribers · <strong>12.7M</strong> total views · <strong>224</strong> videos</p>
+<p><strong>41.7K</strong> subscribers · <strong>12.9M</strong> total views · <strong>224</strong> videos</p>
 <p>Welcome to the cutting edge of music! We use the power of Artificial Intelligence to create Original AI Songs and stunn…</p>
 <!-- channel_id:UCJHZRFwvhHvQVF_40RB2mfw -->
 </td>
 <td width="47%" valign="top">
 <a href="https://www.youtube.com/watch?v=8kNd9eSV7IY"><img src="https://i.ytimg.com/vi/8kNd9eSV7IY/mqdefault.jpg" width="320" alt=""></a>
 <p><strong><a href="https://www.youtube.com/watch?v=8kNd9eSV7IY">හැංගියන් නගේ (Hangiyan Nage) | Sihini Maleena | Official Music Video</a></strong></p>
-<p>Published 2026-11-18 · 192 views</p>
-</td>
-</tr>
-<tr>
-<td width="6%" align="left" valign="middle"><strong>23</strong></td>
-<td width="47%" align="left" valign="middle">
-<p><img src="https://yt3.ggpht.com/bJSwbiooJoyOnxGLcXQsIGD7QWmEy0WZnqvQB_Qy2murPjeVWwF1Jf2fiZ9fTZUcqyOvFEKs=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCxxfJD5EdvXnFcukvAQ2drQ">Oromo AI Music</a></strong></p>
-<p><strong>41K</strong> subscribers · <strong>8M</strong> total views · <strong>175</strong> videos</p>
-<p>Welcome to Oromo AI Musics Oromo AI Musics is dedicated to creating and sharing high-quality AI-generated Oromo music f…</p>
-<!-- channel_id:UCxxfJD5EdvXnFcukvAQ2drQ -->
-</td>
-<td width="47%" valign="top">
-<a href="https://www.youtube.com/watch?v=cSJzdkj07qg"><img src="https://i.ytimg.com/vi/cSJzdkj07qg/mqdefault.jpg" width="320" alt=""></a>
-<p><strong><a href="https://www.youtube.com/watch?v=cSJzdkj07qg">Teeysoo Tee Fageenya ❤️ | Sirba Jaalalaa | New Oromo Music 2026 | OromoAiMusics</a></strong></p>
-<p>Published 2026-11-27 · 3.3K views</p>
+<p>Published 2026-11-18 · 208 views</p>
 </td>
 </tr>
 <tr>
 <td width="6%" align="left" valign="middle"><strong>24</strong></td>
 <td width="47%" align="left" valign="middle">
+<p><img src="https://yt3.ggpht.com/bJSwbiooJoyOnxGLcXQsIGD7QWmEy0WZnqvQB_Qy2murPjeVWwF1Jf2fiZ9fTZUcqyOvFEKs=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCxxfJD5EdvXnFcukvAQ2drQ">Oromo AI Music</a></strong></p>
+<p><strong>41.2K</strong> subscribers · <strong>8M</strong> total views · <strong>176</strong> videos</p>
+<p>Welcome to Oromo AI Musics Oromo AI Musics is dedicated to creating and sharing high-quality AI-generated Oromo music f…</p>
+<!-- channel_id:UCxxfJD5EdvXnFcukvAQ2drQ -->
+</td>
+<td width="47%" valign="top">
+<a href="https://www.youtube.com/watch?v=kgNcKV5xIOE"><img src="https://i.ytimg.com/vi/kgNcKV5xIOE/mqdefault.jpg" width="320" alt=""></a>
+<p><strong><a href="https://www.youtube.com/watch?v=kgNcKV5xIOE">Yaa Dabalee ❤️ Ababa Dhugasa | Female AI Cover | Oromo Music 2026</a></strong></p>
+<p>Published 2026-11-28 · 1.6K views</p>
+</td>
+</tr>
+<tr>
+<td width="6%" align="left" valign="middle"><strong>25</strong></td>
+<td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/ou7Y6BgKJzayud8ALTZF7FNhUB-0pMXDgeJ8xS6f_9gkfwkV1jRIhlZup_X9uTKkV3BenxE4NKs=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCxqgreEOxwLJKXK-xaXvt-Q">Mongol AI Songs Uplift</a></strong></p>
-<p><strong>40.8K</strong> subscribers · <strong>46.6M</strong> total views · <strong>291</strong> videos</p>
+<p><strong>40.8K</strong> subscribers · <strong>46.7M</strong> total views · <strong>291</strong> videos</p>
 <p>🎶 Mongol AI Songs: Технологи + Урлаг 🐎 Монгол ая аялгууны шинэ өнгө төрх, сэтгэл сэргээх аялгуунууд. 💻 AI + DAW Hybrid:…</p>
 <!-- channel_id:UCxqgreEOxwLJKXK-xaXvt-Q -->
 </td>
 <td width="47%" valign="top">
 <a href="https://www.youtube.com/watch?v=VEQ69NEZPmk"><img src="https://i.ytimg.com/vi/VEQ69NEZPmk/mqdefault.jpg" width="320" alt=""></a>
 <p><strong><a href="https://www.youtube.com/watch?v=VEQ69NEZPmk">Цэцэг ичээм/Tsetseg icheem /Reimagined Uplift/ Lyrics</a></strong></p>
-<p>Published 2026-11-27 · 1.1K views</p>
+<p>Published 2026-11-27 · 1.5K views</p>
 </td>
 </tr>
 <tr>
-<td width="6%" align="left" valign="middle"><strong>25</strong></td>
+<td width="6%" align="left" valign="middle"><strong>26</strong></td>
 <td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/1jPqcIrVkchaPVoUsfSxPOt1CxJ8SmlqS2aD-QcJBxnVJFdY0WHZ6p7MpHNGP6iJg7w20F_33-0=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCbDxEAQ-viVqBTFcCywLPxQ">Bongo Trending Ai Music &gt;107k views 8 hrs</a></strong></p>
-<p><strong>37.5K</strong> subscribers · <strong>6.9M</strong> total views · <strong>147</strong> videos</p>
+<p><strong>37.6K</strong> subscribers · <strong>6.9M</strong> total views · <strong>147</strong> videos</p>
 <p>Bongo Ai Music is a fan-made entertainment channel exploring creative, AI-generated music inspired by the style, energy…</p>
 <!-- channel_id:UCbDxEAQ-viVqBTFcCywLPxQ -->
 </td>
@@ -358,10 +372,10 @@ Active YouTube AI music creators with more than 10,000 subscribers, ranked by su
 </td>
 </tr>
 <tr>
-<td width="6%" align="left" valign="middle"><strong>26</strong></td>
+<td width="6%" align="left" valign="middle"><strong>27</strong></td>
 <td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/z5UbbiuoTtkOdUrzLLubpbefWZuq0-g1hrsw3hvBODilvGrj_cUWP1kur5juoIX8lSUIAO-q=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCD-nfm9SCJL4k7C34Dr7vKw">HeartEcho AI Music</a></strong></p>
-<p><strong>33.4K</strong> subscribers · <strong>10.4M</strong> total views · <strong>156</strong> videos</p>
+<p><strong>33.5K</strong> subscribers · <strong>10.4M</strong> total views · <strong>156</strong> videos</p>
 <p>Welcome to Heart Echo — where emotions, memories, and untold stories find their voice. This channel creates emotional m…</p>
 <!-- channel_id:UCD-nfm9SCJL4k7C34Dr7vKw -->
 </td>
@@ -372,35 +386,35 @@ Active YouTube AI music creators with more than 10,000 subscribers, ranked by su
 </td>
 </tr>
 <tr>
-<td width="6%" align="left" valign="middle"><strong>27</strong></td>
+<td width="6%" align="left" valign="middle"><strong>28</strong></td>
 <td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/An5Z4Vavv2Fu1RT4CW7bD6RcxVcu9kuK0XzZ47U9FY7mcKCheLckEx8W5qXEWySmhw6gZVVzRQ=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCDLKLRC-5u6w5QLAYawD2gg">AIクリエイターあしゅ | AsYu</a></strong></p>
-<p><strong>29.7K</strong> subscribers · <strong>15.6M</strong> total views · <strong>245</strong> videos</p>
+<p><strong>29.8K</strong> subscribers · <strong>15.7M</strong> total views · <strong>246</strong> videos</p>
 <p>原曲へのリスペクトを大切&#8203;に、5つの歌声で新しいA&#8203;Iカバーを届けています🎤 昭和/平成/令和、年代問&#8203;わず、音楽のジャンル問わ&#8203;ずAIとDAWで作成した&#8203;曲をあげていきます！ テーマは、 「AI時代の、新しい“亜&#8203;種”になる。」 自分はリアルでギタ…</p>
 <!-- channel_id:UCDLKLRC-5u6w5QLAYawD2gg -->
 </td>
 <td width="47%" valign="top">
-<a href="https://www.youtube.com/watch?v=MLo01W1170Q"><img src="https://i.ytimg.com/vi/MLo01W1170Q/mqdefault.jpg" width="320" alt=""></a>
-<p><strong><a href="https://www.youtube.com/watch?v=MLo01W1170Q">女性ボーカルカバー Official髭男dism - ホワイトノイズ 『東京リベンジャーズ 聖夜決戦編・天竺編』オー&#8203;プニングテーマ ヒゲダン AsYu【AI Cover・MV】</a></strong></p>
-<p>Published 2026-11-23 · 3.2K views</p>
-</td>
-</tr>
-<tr>
-<td width="6%" align="left" valign="middle"><strong>28</strong></td>
-<td width="47%" align="left" valign="middle">
-<p><img src="https://yt3.ggpht.com/EHjsAzfM_OLTlTC7lD37-S4ozjeKsIIF54LFYh8aTaZtU5KcEsCHiZ69WcNFfyTR6RYmAcXnXQ=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCb6RLd1aQMLLl52ZAlLNjUg">王哥Ai</a></strong></p>
-<p><strong>28.3K</strong> subscribers · <strong>17.2M</strong> total views · <strong>1,037</strong> videos</p>
-<p>華語單曲.台語單曲和國台&#8203;語電音不定時上傳~謝謝~ PS:上傳時間如有變動~會在這公告 商業合作信箱:lin20&#8203;250205@gmail&#8203;.com</p>
-<!-- channel_id:UCb6RLd1aQMLLl52ZAlLNjUg -->
-</td>
-<td width="47%" valign="top">
-<a href="https://www.youtube.com/watch?v=52KctOIYs54"><img src="https://i.ytimg.com/vi/52KctOIYs54/mqdefault.jpg" width="320" alt=""></a>
-<p><strong><a href="https://www.youtube.com/watch?v=52KctOIYs54">閩南語歌曲(663.青春&#8203;枉費)青春枉費 付出一切像流水.戀夢破碎 無緣的人免閣追.孤影相對 只有寂寞來包圍.滿面珠淚 誰人會當 #王哥Ai #原創歌曲 #閩南語歌曲 #台語歌曲 #Ai音樂 #ai歌手</a></strong></p>
-<p>Published 2026-11-27 · 525 views</p>
+<a href="https://www.youtube.com/watch?v=fjUivGjroX4"><img src="https://i.ytimg.com/vi/fjUivGjroX4/mqdefault.jpg" width="320" alt=""></a>
+<p><strong><a href="https://www.youtube.com/watch?v=fjUivGjroX4">浜田省吾 - MONEY 女性ボーカルでカバーしてみた！ AsYu【AI Cover・MV】🎤AI Vocal/Reina</a></strong></p>
+<p>Published 2026-11-29 · 805 views</p>
 </td>
 </tr>
 <tr>
 <td width="6%" align="left" valign="middle"><strong>29</strong></td>
+<td width="47%" align="left" valign="middle">
+<p><img src="https://yt3.ggpht.com/EHjsAzfM_OLTlTC7lD37-S4ozjeKsIIF54LFYh8aTaZtU5KcEsCHiZ69WcNFfyTR6RYmAcXnXQ=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCb6RLd1aQMLLl52ZAlLNjUg">王哥Ai</a></strong></p>
+<p><strong>28.3K</strong> subscribers · <strong>17.3M</strong> total views · <strong>1,039</strong> videos</p>
+<p>華語單曲.台語單曲和國台&#8203;語電音不定時上傳~謝謝~ PS:上傳時間如有變動~會在這公告 商業合作信箱:lin20&#8203;250205@gmail&#8203;.com</p>
+<!-- channel_id:UCb6RLd1aQMLLl52ZAlLNjUg -->
+</td>
+<td width="47%" valign="top">
+<a href="https://www.youtube.com/watch?v=Jut4hZWoW08"><img src="https://i.ytimg.com/vi/Jut4hZWoW08/mqdefault.jpg" width="320" alt=""></a>
+<p><strong><a href="https://www.youtube.com/watch?v=Jut4hZWoW08">閩南語歌曲(664.用命&#8203;去拍拚)大風大湧照常行.&#8203;千山佮萬嶺 勇敢向前咱毋驚.用命去拍拚 流汗流血無算啥.腳步踏予正 名聲透京城 #王哥Ai #原創歌曲 #閩南語歌曲 #台語歌曲 #Ai音樂 #ai歌手</a></strong></p>
+<p>Published 2026-11-28 · 517 views</p>
+</td>
+</tr>
+<tr>
+<td width="6%" align="left" valign="middle"><strong>30</strong></td>
 <td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/YTAng46aEBiyL55WMMnmFCWLu7aD1g0vQoHhhje_7ZqxJ4HQT_e8O7yVWZdHKtWPK8Ots9RBQJk=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCNFrPN8weVeh4vUM3vCuS5Q">AI With TechZnap</a></strong></p>
 <p><strong>28.2K</strong> subscribers · <strong>4.4M</strong> total views · <strong>244</strong> videos</p>
@@ -410,11 +424,11 @@ Active YouTube AI music creators with more than 10,000 subscribers, ranked by su
 <td width="47%" valign="top">
 <a href="https://www.youtube.com/watch?v=hL8WrFIejz8"><img src="https://i.ytimg.com/vi/hL8WrFIejz8/mqdefault.jpg" width="320" alt=""></a>
 <p><strong><a href="https://www.youtube.com/watch?v=hL8WrFIejz8">I Directed a Full AI Music Video Without Filming (Neural Frames)</a></strong></p>
-<p>Published 2026-11-23 · 939 views</p>
+<p>Published 2026-11-23 · 956 views</p>
 </td>
 </tr>
 <tr>
-<td width="6%" align="left" valign="middle"><strong>30</strong></td>
+<td width="6%" align="left" valign="middle"><strong>31</strong></td>
 <td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/QtT_NT0EjzyHK1C9mgdqxthsG3KfQCly2o0RFXfh6TfOHRpQ2Im_4HHARctDlGirVOlrPIhyNw=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCYBqg-o7JEZWK229kCsylAA">AI-MUSIC</a></strong></p>
 <p><strong>27.8K</strong> subscribers · <strong>3.1M</strong> total views · <strong>67</strong> videos</p>
@@ -424,11 +438,11 @@ Active YouTube AI music creators with more than 10,000 subscribers, ranked by su
 <td width="47%" valign="top">
 <a href="https://www.youtube.com/watch?v=AfGnL9ogJYg"><img src="https://i.ytimg.com/vi/AfGnL9ogJYg/mqdefault.jpg" width="320" alt=""></a>
 <p><strong><a href="https://www.youtube.com/watch?v=AfGnL9ogJYg">Red Riding Hood - Песня Красной Шапочки (пародия на английском)</a></strong></p>
-<p>Published 2026-11-27 · 2.3K views</p>
+<p>Published 2026-11-27 · 3.2K views</p>
 </td>
 </tr>
 <tr>
-<td width="6%" align="left" valign="middle"><strong>31</strong></td>
+<td width="6%" align="left" valign="middle"><strong>32</strong></td>
 <td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/IfdbYv7YFgyYeQyZqkS0BzHLBlCOIqpB8P_ckMDmV0NRb2xzxOXxdDY2ZTwqrY8rUE-y7c2aQSY=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UC5yhbmy6PtCH9hvalSpQwIA">MONGOL AI SONGS</a></strong></p>
 <p><strong>25.4K</strong> subscribers · <strong>12.4M</strong> total views · <strong>134</strong> videos</p>
@@ -438,11 +452,11 @@ Active YouTube AI music creators with more than 10,000 subscribers, ranked by su
 <td width="47%" valign="top">
 <a href="https://www.youtube.com/watch?v=WspHD2j6znk"><img src="https://i.ytimg.com/vi/WspHD2j6znk/mqdefault.jpg" width="320" alt=""></a>
 <p><strong><a href="https://www.youtube.com/watch?v=WspHD2j6znk">ӨВӨЛИЙН ХАЙР</a></strong></p>
-<p>Published 2026-11-24 · 2K views</p>
+<p>Published 2026-11-24 · 2.6K views</p>
 </td>
 </tr>
 <tr>
-<td width="6%" align="left" valign="middle"><strong>32</strong></td>
+<td width="6%" align="left" valign="middle"><strong>33</strong></td>
 <td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/BzkC9pisRgL0fS6993FHLN9NjdzAIQjWXrg4GECdRUFImHLbH2ex-YG3MWJ7FMJkgZtbciiD=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCEC4_kBaGfVicaAEPuzfq-A">AI Talk</a></strong></p>
 <p><strong>24.9K</strong> subscribers · <strong>2M</strong> total views · <strong>90</strong> videos</p>
@@ -452,67 +466,67 @@ Active YouTube AI music creators with more than 10,000 subscribers, ranked by su
 <td width="47%" valign="top">
 <a href="https://www.youtube.com/watch?v=0YN7c6YmLR8"><img src="https://i.ytimg.com/vi/0YN7c6YmLR8/mqdefault.jpg" width="320" alt=""></a>
 <p><strong><a href="https://www.youtube.com/watch?v=0YN7c6YmLR8">Another storyWeave | YURI&#x27;s First AI Opera — Frankenstein Reimagined</a></strong></p>
-<p>Published 2026-11-14 · 3.5K views</p>
-</td>
-</tr>
-<tr>
-<td width="6%" align="left" valign="middle"><strong>33</strong></td>
-<td width="47%" align="left" valign="middle">
-<p><img src="https://yt3.ggpht.com/mit7qwEW69oSLAzmUOfZtOgAM65MZ7KTROncDvef_vg2HEN4-KTN4eoCR-gUSE3c95diWBFL=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UC3RDfT3-WYWunT9xuh2NEBg">BURNIN&#x27; BRIDGES Ai Music</a></strong></p>
-<p><strong>24.6K</strong> subscribers · <strong>15.3M</strong> total views · <strong>112</strong> videos</p>
-<p>BURNIN&#x27; BRIDGES Ai Music is an outlaw music project and the home of Blackwater Billy, a broken sinner searching for red…</p>
-<!-- channel_id:UC3RDfT3-WYWunT9xuh2NEBg -->
-</td>
-<td width="47%" valign="top">
-<a href="https://www.youtube.com/watch?v=40CMe6QLDGg"><img src="https://i.ytimg.com/vi/40CMe6QLDGg/mqdefault.jpg" width="320" alt=""></a>
-<p><strong><a href="https://www.youtube.com/watch?v=40CMe6QLDGg">Butter My Biscuits | Blackwater Billy | BURNIN&#x27; BRIDGES Ai Music</a></strong></p>
-<p>Published 2026-11-26 · 167 views</p>
+<p>Published 2026-11-14 · 3.6K views</p>
 </td>
 </tr>
 <tr>
 <td width="6%" align="left" valign="middle"><strong>34</strong></td>
 <td width="47%" align="left" valign="middle">
+<p><img src="https://yt3.ggpht.com/mit7qwEW69oSLAzmUOfZtOgAM65MZ7KTROncDvef_vg2HEN4-KTN4eoCR-gUSE3c95diWBFL=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UC3RDfT3-WYWunT9xuh2NEBg">BURNIN&#x27; BRIDGES Ai Music</a></strong></p>
+<p><strong>24.7K</strong> subscribers · <strong>15.3M</strong> total views · <strong>113</strong> videos</p>
+<p>BURNIN&#x27; BRIDGES Ai Music is an outlaw music project and the home of Blackwater Billy, a broken sinner searching for red…</p>
+<!-- channel_id:UC3RDfT3-WYWunT9xuh2NEBg -->
+</td>
+<td width="47%" valign="top">
+<a href="https://www.youtube.com/watch?v=EuZl3XZdYQQ"><img src="https://i.ytimg.com/vi/EuZl3XZdYQQ/mqdefault.jpg" width="320" alt=""></a>
+<p><strong><a href="https://www.youtube.com/watch?v=EuZl3XZdYQQ">Foreign Sequence (Official Music Video) | BURNIN&#x27; BRIDGES Ai Music</a></strong></p>
+<p>Published 2026-11-28 · 447 views</p>
+</td>
+</tr>
+<tr>
+<td width="6%" align="left" valign="middle"><strong>35</strong></td>
+<td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/g7j39-M-wgYH9MhwgaKvMT0wTqEnfYJX1w4eUR9jNl2EWLe4zimpZr8Ucy3UlcK6iItdnjgvjA=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCtqGb7-ed8bWYQwAlEstWvQ">樂隊請就位</a></strong></p>
-<p><strong>23.2K</strong> subscribers · <strong>7.4M</strong> total views · <strong>56</strong> videos</p>
+<p><strong>23.3K</strong> subscribers · <strong>7.5M</strong> total views · <strong>56</strong> videos</p>
 <p>樂隊請就位🤟 創造能讓大家開心的AI音綜🎶 AIGC創作者，AI音樂創作 嚴禁搬運視頻☠️ 想聽完整版音樂可移步 音樂合集https://&#8203;m.novelfm.co&#8203;m/s/8Q8Th4qr&#8203;0w4/</p>
 <!-- channel_id:UCtqGb7-ed8bWYQwAlEstWvQ -->
 </td>
 <td width="47%" valign="top">
 <a href="https://www.youtube.com/watch?v=aTFi0bFUX-U"><img src="https://i.ytimg.com/vi/aTFi0bFUX-U/mqdefault.jpg" width="320" alt=""></a>
 <p><strong><a href="https://www.youtube.com/watch?v=aTFi0bFUX-U">寧采臣與聶小倩合唱《解》&#8203;，月色為證，深情為引。蘭&#8203;若寺的一場相逢，縱使人鬼&#8203;殊途，也曾拼盡一切，只為&#8203;與心愛之人相守。</a></strong></p>
-<p>Published 2026-11-27 · 3.1K views</p>
-</td>
-</tr>
-<tr>
-<td width="6%" align="left" valign="middle"><strong>35</strong></td>
-<td width="47%" align="left" valign="middle">
-<p><img src="https://yt3.ggpht.com/uuv1hji10gdexcrgoE1-OZZnClAPTlVuug9ez30y4EqFLY_RL9jaYkLS-dg8TeiL3UPX3uPM=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCLdlCCBaCqZTSLEsFQTdPgw">AI.Mitabha Music</a></strong></p>
-<p><strong>22.6K</strong> subscribers · <strong>897K</strong> total views · <strong>330</strong> videos</p>
-<p>AI.Mitabha Music｜用科技與音樂&#8203;，傳遞古老智慧的療癒之聲 結合前沿 AI 影音生成與豐富多元的當代&#8203;音樂曲風，我們致力於打破&#8203;傳統界限，將佛法經文轉化&#8203;為動人優美的現代音樂動畫 MV。 ✦ 頻道內容焦點： 經文音樂創作：《心經》、…</p>
-<!-- channel_id:UCLdlCCBaCqZTSLEsFQTdPgw -->
-</td>
-<td width="47%" valign="top">
-<a href="https://www.youtube.com/watch?v=ag6k2BI8OTQ"><img src="https://i.ytimg.com/vi/ag6k2BI8OTQ/mqdefault.jpg" width="320" alt=""></a>
-<p><strong><a href="https://www.youtube.com/watch?v=ag6k2BI8OTQ">六時吉祥・男聲版｜佛教生&#8203;日祝福歌・福慧雙增平安喜&#8203;樂 #Shorts</a></strong></p>
-<p>Published 2026-11-28 · 2 views</p>
+<p>Published 2026-11-27 · 4.1K views</p>
 </td>
 </tr>
 <tr>
 <td width="6%" align="left" valign="middle"><strong>36</strong></td>
 <td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/M9pw4pzK6F10ZITm7uGqV-icc8-CMLiVJLS5ptpLEph7ZblBjQFYXShQznDlXyG-pvMWbDJw=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCOvpLBHeRp88uTVH4YBNrBA">Sutunes - AI Song Generator</a></strong></p>
-<p><strong>22.6K</strong> subscribers · <strong>32M</strong> total views · <strong>256</strong> videos</p>
+<p><strong>22.7K</strong> subscribers · <strong>32.9M</strong> total views · <strong>259</strong> videos</p>
 <p>🎵 **Sutunes – AI Music &amp; Song Maker** Create unique songs with AI in just seconds. Whether you are writing your first l…</p>
 <!-- channel_id:UCOvpLBHeRp88uTVH4YBNrBA -->
 </td>
 <td width="47%" valign="top">
-<a href="https://www.youtube.com/watch?v=8EmNDwU5MCc"><img src="https://i.ytimg.com/vi/8EmNDwU5MCc/mqdefault.jpg" width="320" alt=""></a>
-<p><strong><a href="https://www.youtube.com/watch?v=8EmNDwU5MCc">One AI Music Idea, Any Genre, Your Language: Sutunes</a></strong></p>
-<p>Published 2026-11-28 · 126 views</p>
+<a href="https://www.youtube.com/watch?v=INo_KD8Cctk"><img src="https://i.ytimg.com/vi/INo_KD8Cctk/mqdefault.jpg" width="320" alt=""></a>
+<p><strong><a href="https://www.youtube.com/watch?v=INo_KD8Cctk">Liverpool vs Arsenal: who do you think would take all three points in this showdown? Make your pick!</a></strong></p>
+<p>Published 2026-11-29 · 2.9K views</p>
 </td>
 </tr>
 <tr>
 <td width="6%" align="left" valign="middle"><strong>37</strong></td>
+<td width="47%" align="left" valign="middle">
+<p><img src="https://yt3.ggpht.com/uuv1hji10gdexcrgoE1-OZZnClAPTlVuug9ez30y4EqFLY_RL9jaYkLS-dg8TeiL3UPX3uPM=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCLdlCCBaCqZTSLEsFQTdPgw">AI.Mitabha Music</a></strong></p>
+<p><strong>22.6K</strong> subscribers · <strong>902.3K</strong> total views · <strong>332</strong> videos</p>
+<p>AI.Mitabha Music｜用科技與音樂&#8203;，傳遞古老智慧的療癒之聲 結合前沿 AI 影音生成與豐富多元的當代&#8203;音樂曲風，我們致力於打破&#8203;傳統界限，將佛法經文轉化&#8203;為動人優美的現代音樂動畫 MV。 ✦ 頻道內容焦點： 經文音樂創作：《心經》、…</p>
+<!-- channel_id:UCLdlCCBaCqZTSLEsFQTdPgw -->
+</td>
+<td width="47%" valign="top">
+<a href="https://www.youtube.com/watch?v=dvKXN3mMYcs"><img src="https://i.ytimg.com/vi/dvKXN3mMYcs/mqdefault.jpg" width="320" alt=""></a>
+<p><strong><a href="https://www.youtube.com/watch?v=dvKXN3mMYcs">《心經》空靈電音梵唱｜3&#8203;分鐘視聽冥想・心無掛礙無&#8203;有恐怖 #Shorts</a></strong></p>
+<p>Published 2026-11-29 · 0 views</p>
+</td>
+</tr>
+<tr>
+<td width="6%" align="left" valign="middle"><strong>38</strong></td>
 <td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/D8jKsKPWzQfHhg3CZBvXlp8fQEa7Cb0oqYGZOg3zIFwqD_THWV7vyEzkJ8OyzSx7Gz4QIY-nIZ4=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UC8PygoMQIFLaPSoGkNIKEWA">Ai DJ</a></strong></p>
 <p><strong>22.4K</strong> subscribers · <strong>3.5M</strong> total views · <strong>164</strong> videos</p>
@@ -522,11 +536,11 @@ Active YouTube AI music creators with more than 10,000 subscribers, ranked by su
 <td width="47%" valign="top">
 <a href="https://www.youtube.com/watch?v=mYOQtpM5DWc"><img src="https://i.ytimg.com/vi/mYOQtpM5DWc/mqdefault.jpg" width="320" alt=""></a>
 <p><strong><a href="https://www.youtube.com/watch?v=mYOQtpM5DWc">Hyperlight - Melodic Trance 2026 Vol. 95 - Deep Melodic Dream Trance EDM Mix</a></strong></p>
-<p>Published 2026-11-27 · 927 views</p>
+<p>Published 2026-11-27 · 1.2K views</p>
 </td>
 </tr>
 <tr>
-<td width="6%" align="left" valign="middle"><strong>38</strong></td>
+<td width="6%" align="left" valign="middle"><strong>39</strong></td>
 <td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/FN0c2-0Yuf0vzBXqX6FD7KxBHBNnskgVV7kavTWLjMyMlCOYd1fS6jLEuDlsfjKyVl0DxZ0ofg=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UClwdSR-3izWoEPFzxYsqtuQ">AI  COZY  MUSIC  RELAX</a></strong></p>
 <p><strong>17.6K</strong> subscribers · <strong>8.9M</strong> total views · <strong>208</strong> videos</p>
@@ -536,11 +550,11 @@ Active YouTube AI music creators with more than 10,000 subscribers, ranked by su
 <td width="47%" valign="top">
 <a href="https://www.youtube.com/watch?v=zo9_Otl6JFw"><img src="https://i.ytimg.com/vi/zo9_Otl6JFw/mqdefault.jpg" width="320" alt=""></a>
 <p><strong><a href="https://www.youtube.com/watch?v=zo9_Otl6JFw">Chill &amp; Soulful Vibes- 心地よいリズムR&amp;Bチルソング2選 /90&#x27;s R&amp;B×HipHopの最&#8203;強チルMIX/Backg&#8203;round Music for Work#shorts</a></strong></p>
-<p>Published 2026-11-24 · 9K views</p>
+<p>Published 2026-11-24 · 10.3K views</p>
 </td>
 </tr>
 <tr>
-<td width="6%" align="left" valign="middle"><strong>39</strong></td>
+<td width="6%" align="left" valign="middle"><strong>40</strong></td>
 <td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/OSqYXvvL33KPsX56QzfYt6nxFiOYdTHcr93Hc2v8DZc5oFBed4n7K9gz9eOuUk91y2cYqTeLRw=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UC3CwwsVRCWCLIyrC19QLW_Q">Samoan Music (Samoan AI music) Tamaiti Vaitele</a></strong></p>
 <p><strong>16.9K</strong> subscribers · <strong>9.7M</strong> total views · <strong>255</strong> videos</p>
@@ -550,39 +564,39 @@ Active YouTube AI music creators with more than 10,000 subscribers, ranked by su
 <td width="47%" valign="top">
 <a href="https://www.youtube.com/watch?v=dgzzRRGEiZg"><img src="https://i.ytimg.com/vi/dgzzRRGEiZg/mqdefault.jpg" width="320" alt=""></a>
 <p><strong><a href="https://www.youtube.com/watch?v=dgzzRRGEiZg">Non Stop Christmas Samoan AI Remix 2026 </a></strong></p>
-<p>Published 2026-11-20 · 19.6K views</p>
-</td>
-</tr>
-<tr>
-<td width="6%" align="left" valign="middle"><strong>40</strong></td>
-<td width="47%" align="left" valign="middle">
-<p><img src="https://yt3.ggpht.com/U3oAom6EXOGZDIlCO5IElugQgOocxRGoxzuUYiYSX_zAP9p5maXA1q7alBCu-DY0ekfqwjaHLg=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCTTrKMLOXbqFCI5WQ9PFenA">A-WEI - AI(阿偉音樂)</a></strong></p>
-<p><strong>16.1K</strong> subscribers · <strong>14.8M</strong> total views · <strong>1,266</strong> videos</p>
-<p>❤️支持本頻道加入會員,&#8203;完成你音樂夢想,這是一個&#8203;協同大家創作歌曲的頻道，&#8203;你也可擁有自己協同創作的&#8203;歌曲，冠上你的名字在Yo&#8203;uTube 上播放,並分享給親朋好友! 💖歌曲同意其他頻道推廣引用 ❤️頻道上所有協同創作的&#8203;歌曲的版權需同意由本頻道&#8203;主…</p>
-<!-- channel_id:UCTTrKMLOXbqFCI5WQ9PFenA -->
-</td>
-<td width="47%" valign="top">
-<a href="https://www.youtube.com/watch?v=KteBDEBx6hE"><img src="https://i.ytimg.com/vi/KteBDEBx6hE/mqdefault.jpg" width="320" alt=""></a>
-<p><strong><a href="https://www.youtube.com/watch?v=KteBDEBx6hE">💔保證好聽! [#台語]《#心內攏是你&#8203;》🥀獻給每一個嘴上說放棄&#8203;、心裡卻放不下的人💔#N&#8203;ice song |A-WEI #Music#原創#MV&#8203;(261128) | #ai #阿偉音樂#閩南語</a></strong></p>
-<p>Published 2026-11-28 · 878 views</p>
+<p>Published 2026-11-20 · 20.8K views</p>
 </td>
 </tr>
 <tr>
 <td width="6%" align="left" valign="middle"><strong>41</strong></td>
 <td width="47%" align="left" valign="middle">
+<p><img src="https://yt3.ggpht.com/U3oAom6EXOGZDIlCO5IElugQgOocxRGoxzuUYiYSX_zAP9p5maXA1q7alBCu-DY0ekfqwjaHLg=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCTTrKMLOXbqFCI5WQ9PFenA">A-WEI - AI(阿偉音樂)</a></strong></p>
+<p><strong>16.1K</strong> subscribers · <strong>14.8M</strong> total views · <strong>1,269</strong> videos</p>
+<p>❤️支持本頻道加入會員,&#8203;完成你音樂夢想,這是一個&#8203;協同大家創作歌曲的頻道，&#8203;你也可擁有自己協同創作的&#8203;歌曲，冠上你的名字在Yo&#8203;uTube 上播放,並分享給親朋好友! 💖歌曲同意其他頻道推廣引用 ❤️頻道上所有協同創作的&#8203;歌曲的版權需同意由本頻道&#8203;主…</p>
+<!-- channel_id:UCTTrKMLOXbqFCI5WQ9PFenA -->
+</td>
+<td width="47%" valign="top">
+<a href="https://www.youtube.com/watch?v=zUnCxZTwCK4"><img src="https://i.ytimg.com/vi/zUnCxZTwCK4/mqdefault.jpg" width="320" alt=""></a>
+<p><strong><a href="https://www.youtube.com/watch?v=zUnCxZTwCK4">[#台語]《一千冬》🥀跨&#8203;越千年的深情告白！閩南語&#8203;古風神曲「就算時間風沙再&#8203;大，我也甘願為你守候」💔&#8203;#Nice song |A-WEI #Music#原創#MV&#8203;(261129) #ai #阿偉音樂#閩南語</a></strong></p>
+<p>Published 2026-11-29 · 303 views</p>
+</td>
+</tr>
+<tr>
+<td width="6%" align="left" valign="middle"><strong>42</strong></td>
+<td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/vpgTX_RU1FqKQQ1KfXBJhMjvSXoFjOCjkBRVaoj76J4O8e_GSEA8PFQV8Ueri7HKr9q6_OOh=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCDIloCskZeTyShWapOOqNrw">Hoshi AI Music</a></strong></p>
-<p><strong>14.8K</strong> subscribers · <strong>8.7M</strong> total views · <strong>328</strong> videos</p>
+<p><strong>14.9K</strong> subscribers · <strong>8.8M</strong> total views · <strong>328</strong> videos</p>
 <p>Hoshi AI Musicへようこそ🌙 あの頃、心に残ったアニメ&#8203;の歌を、もう一度。 大好きなアニソンや劇伴を&#8203;、女性ボーカルのカバーや&#8203;アレンジでお届けしていま&#8203;す。心に寄り添うピアノか&#8203;ら、壮大なオーケストラま&#8203;で。原曲の魅力を大切にし&#8203;ながら、…</p>
 <!-- channel_id:UCDIloCskZeTyShWapOOqNrw -->
 </td>
 <td width="47%" valign="top">
 <a href="https://www.youtube.com/watch?v=aTKIygdvtIs"><img src="https://i.ytimg.com/vi/aTKIygdvtIs/mqdefault.jpg" width="320" alt=""></a>
 <p><strong><a href="https://www.youtube.com/watch?v=aTKIygdvtIs">【機動戦士ガンダム 逆襲のシャア】BEYOND THE TIME 女性ボーカル 現代ロックアレンジ【AI Cover】</a></strong></p>
-<p>Published 2026-11-28 · 2.5K views</p>
+<p>Published 2026-11-28 · 10.6K views</p>
 </td>
 </tr>
 <tr>
-<td width="6%" align="left" valign="middle"><strong>42</strong></td>
+<td width="6%" align="left" valign="middle"><strong>43</strong></td>
 <td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/JHvudU64LLGIfqd-gPR4doDNlZUmJ2oOAQUkjF6gtJ22b9TL7BOzgzqzbP9TEjQ1ZaODo0pJjA=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCoO5VbmU2PLPQqsUXPuFTnw">老鄭的AI音樂創作</a></strong></p>
 <p><strong>14.8K</strong> subscribers · <strong>5.4M</strong> total views · <strong>94</strong> videos</p>
@@ -592,39 +606,39 @@ Active YouTube AI music creators with more than 10,000 subscribers, ranked by su
 <td width="47%" valign="top">
 <a href="https://www.youtube.com/watch?v=jmG3ZLqjCyw"><img src="https://i.ytimg.com/vi/jmG3ZLqjCyw/mqdefault.jpg" width="320" alt=""></a>
 <p><strong><a href="https://www.youtube.com/watch?v=jmG3ZLqjCyw">《獨角戲》｜💔催淚華語情&#8203;歌｜歡迎點讚、訂閱、分享&#8203;。#華語流行  #催淚神曲 #唱歌 #華語經典 #音樂</a></strong></p>
-<p>Published 2026-11-28 · 947 views</p>
-</td>
-</tr>
-<tr>
-<td width="6%" align="left" valign="middle"><strong>43</strong></td>
-<td width="47%" align="left" valign="middle">
-<p><img src="https://yt3.ggpht.com/UxnN0lYGArj6c9mL3-b1rjMad23MJKB86A218qSpOjD0hxymToqaANW08iYkD7oYrJT6FKT3=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCJGnsJvn9jBQ7ATwvSHdmew">Donna AI Song &amp; Music Maker</a></strong></p>
-<p><strong>13K</strong> subscribers · <strong>1.5M</strong> total views · <strong>337</strong> videos</p>
-<p>Discover the future of music creation with Donna - where Al meets artistry to empower anyone to become a music maker. W…</p>
-<!-- channel_id:UCJGnsJvn9jBQ7ATwvSHdmew -->
-</td>
-<td width="47%" valign="top">
-<a href="https://www.youtube.com/watch?v=l7CoJfFzewk"><img src="https://i.ytimg.com/vi/l7CoJfFzewk/mqdefault.jpg" width="320" alt=""></a>
-<p><strong><a href="https://www.youtube.com/watch?v=l7CoJfFzewk">Big Songs. Zero Studio Required 🚜💥</a></strong></p>
-<p>Published 2026-11-27 · 31 views</p>
+<p>Published 2026-11-28 · 1.7K views</p>
 </td>
 </tr>
 <tr>
 <td width="6%" align="left" valign="middle"><strong>44</strong></td>
 <td width="47%" align="left" valign="middle">
-<p><img src="https://yt3.ggpht.com/U1vuyR27F3fLu3IgrBYaMBhnsQP8sgHnthTShlj95mWZZUXryvJDD366qVhZLbXRuhe_OI-j=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCOjNH3eOaM-6skdn8pFUvRg">AI MUSIC LAB</a></strong></p>
-<p><strong>13K</strong> subscribers · <strong>13.8M</strong> total views · <strong>702</strong> videos</p>
-<p>🎶 Vitajte na kanáli MUZIKA-PS! 🇸🇰 Ak máte radi slovenské ľudové piesne, moderné folklórne spracovanie a filmovú atmosfé…</p>
-<!-- channel_id:UCOjNH3eOaM-6skdn8pFUvRg -->
+<p><img src="https://yt3.ggpht.com/UxnN0lYGArj6c9mL3-b1rjMad23MJKB86A218qSpOjD0hxymToqaANW08iYkD7oYrJT6FKT3=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCJGnsJvn9jBQ7ATwvSHdmew">Donna AI Song &amp; Music Maker</a></strong></p>
+<p><strong>13K</strong> subscribers · <strong>1.5M</strong> total views · <strong>338</strong> videos</p>
+<p>Discover the future of music creation with Donna - where Al meets artistry to empower anyone to become a music maker. W…</p>
+<!-- channel_id:UCJGnsJvn9jBQ7ATwvSHdmew -->
 </td>
 <td width="47%" valign="top">
-<a href="https://www.youtube.com/watch?v=WPImFxja8p4"><img src="https://i.ytimg.com/vi/WPImFxja8p4/mqdefault.jpg" width="320" alt=""></a>
-<p><strong><a href="https://www.youtube.com/watch?v=WPImFxja8p4">👉👉Chodím po nábreží 🌅💍🌊🎻| Romantický  Valčík | Príbeh o Čakaní pri Dunaji a Svadobnej Obrúčke</a></strong></p>
-<p>Published 2026-11-26 · 1K views</p>
+<a href="https://www.youtube.com/watch?v=Ihoa-4WNTwY"><img src="https://i.ytimg.com/vi/Ihoa-4WNTwY/mqdefault.jpg" width="320" alt=""></a>
+<p><strong><a href="https://www.youtube.com/watch?v=Ihoa-4WNTwY">Make Your First Song with Donna AI 🎵💙</a></strong></p>
+<p>Published 2026-11-28 · 31 views</p>
 </td>
 </tr>
 <tr>
 <td width="6%" align="left" valign="middle"><strong>45</strong></td>
+<td width="47%" align="left" valign="middle">
+<p><img src="https://yt3.ggpht.com/U1vuyR27F3fLu3IgrBYaMBhnsQP8sgHnthTShlj95mWZZUXryvJDD366qVhZLbXRuhe_OI-j=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCOjNH3eOaM-6skdn8pFUvRg">AI MUSIC LAB</a></strong></p>
+<p><strong>13K</strong> subscribers · <strong>13.8M</strong> total views · <strong>705</strong> videos</p>
+<p>🎶 Vitajte na kanáli MUZIKA-PS! 🇸🇰 Ak máte radi slovenské ľudové piesne, moderné folklórne spracovanie a filmovú atmosfé…</p>
+<!-- channel_id:UCOjNH3eOaM-6skdn8pFUvRg -->
+</td>
+<td width="47%" valign="top">
+<a href="https://www.youtube.com/watch?v=r61YIJUuJTM"><img src="https://i.ytimg.com/vi/r61YIJUuJTM/mqdefault.jpg" width="320" alt=""></a>
+<p><strong><a href="https://www.youtube.com/watch?v=r61YIJUuJTM">🥁🎶Za pondelka rána 😂💃 Keď ju rodičia vydajú nasilu a ona sa ženíchovi o polnoci otočí chrbtom!</a></strong></p>
+<p>Published 2026-11-28 · 1.2K views</p>
+</td>
+</tr>
+<tr>
+<td width="6%" align="left" valign="middle"><strong>46</strong></td>
 <td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/v3Wdxu83pxMcWp7WN59cdARIqzQzK4bf48l8OvZGJAN_4-7lA1iWtgu0Q-UTu7qiJkIaRam7yQ=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCw_f5Y8NKR_68pE2Aacx6aQ">Creative-AI Music</a></strong></p>
 <p><strong>12.2K</strong> subscribers · <strong>1.5M</strong> total views · <strong>138</strong> videos</p>
@@ -634,49 +648,49 @@ Active YouTube AI music creators with more than 10,000 subscribers, ranked by su
 <td width="47%" valign="top">
 <a href="https://www.youtube.com/watch?v=LY0pWuGb4U0"><img src="https://i.ytimg.com/vi/LY0pWuGb4U0/mqdefault.jpg" width="320" alt=""></a>
 <p><strong><a href="https://www.youtube.com/watch?v=LY0pWuGb4U0">やば～い🔥このBASS、&#8203;身体が勝手に動く。K-P&#8203;OP×EDM×RAP｜仕&#8203;事・ドライブ・Worko&#8203;ut・作業用BGM｜テン&#8203;ション爆上げ🔥【重低音】</a></strong></p>
-<p>Published 2026-11-22 · 2.4K views</p>
+<p>Published 2026-11-22 · 2.6K views</p>
 </td>
 </tr>
 <tr>
-<td width="6%" align="left" valign="middle"><strong>46</strong></td>
+<td width="6%" align="left" valign="middle"><strong>47</strong></td>
 <td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/8mMeWuJGzS73K2IEtKatUF8yhlO78fDZ9B99QYwzvEGfflCB1_DbNgRvefvsm2rUQcYlG6If=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCWU31pxJA6r_3pl0-dCn7MA">Chili AI Music</a></strong></p>
-<p><strong>11.2K</strong> subscribers · <strong>997.6K</strong> total views · <strong>922</strong> videos</p>
+<p><strong>11.2K</strong> subscribers · <strong>999.1K</strong> total views · <strong>922</strong> videos</p>
 <p>Chill AI Music is your premier destination for AI-powered electronic music, featuring immersive 24/7 live radio and pro…</p>
 <!-- channel_id:UCWU31pxJA6r_3pl0-dCn7MA -->
 </td>
 <td width="47%" valign="top">
 <a href="https://www.youtube.com/watch?v=nO6-hosglKQ"><img src="https://i.ytimg.com/vi/nO6-hosglKQ/mqdefault.jpg" width="320" alt=""></a>
 <p><strong><a href="https://www.youtube.com/watch?v=nO6-hosglKQ">Uplifting Trance 2026 | Where the Sky Opens</a></strong></p>
-<p>Published 2026-11-27 · 186 views</p>
+<p>Published 2026-11-27 · 364 views</p>
 </td>
 </tr>
 <tr>
-<td width="6%" align="left" valign="middle"><strong>47</strong></td>
+<td width="6%" align="left" valign="middle"><strong>48</strong></td>
 <td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/4lHBmVQyGCdl1bfBFcLfG7KCTbuRfWghJM0xaBDN7HrLIraoC5MLq921W_oOV3wBldh7XxaY=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCB8IzXLdP6Y5eTrnKXjL37A">AI lyrics songs</a></strong></p>
-<p><strong>10.6K</strong> subscribers · <strong>3.4M</strong> total views · <strong>219</strong> videos</p>
+<p><strong>10.6K</strong> subscribers · <strong>3.5M</strong> total views · <strong>219</strong> videos</p>
 <p>🎵 WELCOME TO AI LYRICS SONGS 💛 Explore Balochi music, traditional folk songs and AI-generated Balochi songs. 🎶 MUSIC: T…</p>
 <!-- channel_id:UCB8IzXLdP6Y5eTrnKXjL37A -->
 </td>
 <td width="47%" valign="top">
 <a href="https://www.youtube.com/watch?v=pup65-rtzWk"><img src="https://i.ytimg.com/vi/pup65-rtzWk/mqdefault.jpg" width="320" alt=""></a>
 <p><strong><a href="https://www.youtube.com/watch?v=pup65-rtzWk">KAYE SHAPE NEMA | 😘 | کائی شپی نیما  | Balochi Traditional Cover SONG | Tribute to - ShamShok Banok</a></strong></p>
-<p>Published 2026-11-25 · 1.6K views</p>
+<p>Published 2026-11-25 · 2K views</p>
 </td>
 </tr>
 <tr>
-<td width="6%" align="left" valign="middle"><strong>48</strong></td>
+<td width="6%" align="left" valign="middle"><strong>49</strong></td>
 <td width="47%" align="left" valign="middle">
 <p><img src="https://yt3.ggpht.com/1YnAOB4tuDcf-lfCSXdb9HRvdBrVdArNdHDFWTMJLJRJHVf41YxCoKuMDJz91YmIg8PQp58iSg=s800-c-k-c0x00ffffff-no-rj" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCZTkyf4mw3EbFw4OajolGrw">AI Music Studio</a></strong></p>
-<p><strong>10.6K</strong> subscribers · <strong>2.4M</strong> total views · <strong>173</strong> videos</p>
+<p><strong>10.6K</strong> subscribers · <strong>2.4M</strong> total views · <strong>174</strong> videos</p>
 <p>【AI Music Studio】へようこそ！ このチャンネルではAIで&#8203;作成したコンテンツや音楽&#8203;をご提供するチャンネルで&#8203;す。 AIが作詞・作曲をした曲&#8203;をAIシンガーが歌います&#8203;。 世界に一つだけの音楽をお&#8203;届けします。 あなたの勉強時間や仕事…</p>
 <!-- channel_id:UCZTkyf4mw3EbFw4OajolGrw -->
 </td>
 <td width="47%" valign="top">
-<a href="https://www.youtube.com/watch?v=j8Bj6tUGTxg"><img src="https://i.ytimg.com/vi/j8Bj6tUGTxg/mqdefault.jpg" width="320" alt=""></a>
-<p><strong><a href="https://www.youtube.com/watch?v=j8Bj6tUGTxg">【洋楽ラブバラード】心に&#8203;残る、甘く切ない大人のラ&#8203;ブソング集</a></strong></p>
-<p>Published 2026-11-07 · 2K views</p>
+<a href="https://www.youtube.com/watch?v=lQOrfL7_MCI"><img src="https://i.ytimg.com/vi/lQOrfL7_MCI/mqdefault.jpg" width="320" alt=""></a>
+<p><strong><a href="https://www.youtube.com/watch?v=lQOrfL7_MCI">【心に響く洋楽バラード】&#8203;永遠の愛を歌う、美しく感&#8203;動的なラブソング10選</a></strong></p>
+<p>Published 2026-11-29 · 92 views</p>
 </td>
 </tr>
 </tbody>
