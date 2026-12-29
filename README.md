@@ -94,6 +94,20 @@ Active YouTube AI music creators with more than 10,000 subscribers, ranked by su
 <tr>
 <td width="6%" align="left" valign="middle"><strong>7</strong></td>
 <td width="47%" align="left" valign="middle">
+<p><img src="https://ik.imagekit.io/jwsd9fpbm/media/youtube/creator/UC0iwllUK_jZSvQN1NVDU2QQ.webp" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UC0iwllUK_jZSvQN1NVDU2QQ">Eternal Ai Music </a></strong></p>
+<p><strong>287K</strong> subscribers · <strong>148.1M</strong> total views · <strong>317</strong> videos</p>
+<p>Eternal AI Music 🎶 Timeless music powered by artificial intelligence. Relive the golden era through AI-generated melodi…</p>
+<!-- channel_id:UC0iwllUK_jZSvQN1NVDU2QQ -->
+</td>
+<td width="47%" valign="top">
+<a href="https://www.youtube.com/watch?v=Y72XK4LJnAo"><img src="https://i.ytimg.com/vi/Y72XK4LJnAo/mqdefault.jpg" width="320" alt=""></a>
+<p><strong><a href="https://www.youtube.com/watch?v=Y72XK4LJnAo">❤️ Remember This Beautiful Phil Collins Classic? 🎶 #PhilCollins #80sMusic #Oldies #Shorts</a></strong></p>
+<p>Published 2026-12-29 · 775 views</p>
+</td>
+</tr>
+<tr>
+<td width="6%" align="left" valign="middle"><strong>8</strong></td>
+<td width="47%" align="left" valign="middle">
 <p><img src="https://ik.imagekit.io/jwsd9fpbm/media/youtube/creator/UCw2k3c9HcSixxGGWm7-9frw.webp" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UCw2k3c9HcSixxGGWm7-9frw">T.N. Beats【Original Songs and AI-Generated Video】</a></strong></p>
 <p><strong>275K</strong> subscribers · <strong>2.3M</strong> total views · <strong>260</strong> videos</p>
 <p>&quot;T.N.&#x27;s Original Music × The New World of Generative AI Visuals&quot; This channel challenges the limits of generative AI by…</p>
@@ -103,20 +117,6 @@ Active YouTube AI music creators with more than 10,000 subscribers, ranked by su
 <a href="https://www.youtube.com/watch?v=QSeGiErCshk"><img src="https://i.ytimg.com/vi/QSeGiErCshk/mqdefault.jpg" width="320" alt=""></a>
 <p><strong><a href="https://www.youtube.com/watch?v=QSeGiErCshk">青空リスタート｜T.N. feat. 宮舞モカ（Synthesizer V 2 AI）【4K 3DライブMV】</a></strong></p>
 <p>Published 2026-12-23 · 298 views</p>
-</td>
-</tr>
-<tr>
-<td width="6%" align="left" valign="middle"><strong>8</strong></td>
-<td width="47%" align="left" valign="middle">
-<p><img src="https://ik.imagekit.io/jwsd9fpbm/media/youtube/creator/UC0iwllUK_jZSvQN1NVDU2QQ.webp" width="64" height="64" alt=""> <strong><a href="https://www.youtube.com/channel/UC0iwllUK_jZSvQN1NVDU2QQ">Eternal Ai Music </a></strong></p>
-<p><strong>263K</strong> subscribers · <strong>132.9M</strong> total views · <strong>301</strong> videos</p>
-<p>Eternal AI Music 🎶 Timeless music powered by artificial intelligence. Relive the golden era through AI-generated melodi…</p>
-<!-- channel_id:UC0iwllUK_jZSvQN1NVDU2QQ -->
-</td>
-<td width="47%" valign="top">
-<a href="https://www.youtube.com/watch?v=2Q1XmIXZWks"><img src="https://i.ytimg.com/vi/2Q1XmIXZWks/mqdefault.jpg" width="320" alt=""></a>
-<p><strong><a href="https://www.youtube.com/watch?v=2Q1XmIXZWks">💔 Some Songs Touch Your Heart and Never Let Go! 🥺 | Lewis Capaldi – Someone You Loved (2019) #Shorts</a></strong></p>
-<p>Published 2026-12-21 · 1.9K views</p>
 </td>
 </tr>
 <tr>
